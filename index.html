@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Proyecto Final - Ostoich Estética</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+
+<body>
+    <header class="topbar">
+        <div class="container topbar__inner">
+            <div class="brand">
+                <img src="img/logo.png" alt="Estética Ostoich" class="brand__logo">
+                <span class="brand__name">Estética Ostoich</span>
+            </div>
+
+            <div class="pill">
+                <span>Carrito</span>
+                <span id="badge-count" class="pill__badge">0</span>
+            </div>
+        </div>
+    </header>
+
+
+
+    <main class="container layout">
+        <!-- IZQ -->
+        <section class="panel">
+            <div class="panel__header">
+                <div>
+                    <h2 class="panel__title">Servicios</h2>
+                    <p class="panel__subtitle">Elegí y agregá al carrito. Descuento 10% desde $30.000.</p>
+                </div>
+
+                <div class="filters">
+                    <div class="filters__row">
+                        <div class="input">
+                            <span class="input__icon">⌕</span>
+                            <input id="search" type="search" placeholder="Buscar servicio..." />
+                        </div>
+
+                        <select id="categoria" class="select">
+                            <option value="Todas">Todas</option>
+                        </select>
+
+                        <select id="orden" class="select">
+                            <option value="recomendado">Orden: recomendado</option>
+                            <option value="precio-asc">Precio: menor a mayor</option>
+                            <option value="precio-desc">Precio: mayor a menor</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div id="catalogo" class="catalogo">
+
+            </div>
+
+            <div class="hint">
+                <div class="hint__dot"></div>
+                <p class="hint__text">
+                    Tip: Probá filtrar por categoría y ordenar por precio para comparar.
+                </p>
+            </div>
+        </section>
+
+        <!-- DER -->
+        <aside class="panel panel--sticky">
+            <div class="panel__header panel__header--row">
+                <div>
+                    <h2 class="panel__title">Tu carrito</h2>
+                    <p class="panel__subtitle">Revisá cantidades y finalizá la reserva.</p>
+                </div>
+
+                <button id="btn-vaciar" class="btn btn--ghost" type="button">Vaciar</button>
+            </div>
+
+            <div class="tableWrap">
+                <table class="table" aria-label="Tabla del carrito">
+                    <thead>
+                        <tr>
+                            <th>Servicio</th>
+                            <th class="num">Precio</th>
+                            <th class="num">Cant.</th>
+                            <th class="num">Subtotal</th>
+                            <th class="num">Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="carrito-body"></tbody>
+                </table>
+            </div>
+
+            <div id="totales" class="totals"></div>
+
+            <div class="divider"></div>
+
+            <div class="checkout">
+                <div class="checkout__header">
+                    <h3 class="checkout__title">Checkout</h3>
+                    <span class="badge">Datos precargados</span>
+                </div>
+                <p class="muted">
+                    Completá fecha y hora preferidas. Luego finalizá o enviá el resumen por WhatsApp.
+                </p>
+
+                <form id="form-checkout" class="form">
+                    <div class="form__grid">
+                        <div class="field">
+                            <label for="nombre">Nombre</label>
+                            <input id="nombre" type="text" />
+                            <small class="error" id="err-nombre"></small>
+                        </div>
+
+                        <div class="field">
+                            <label for="telefono">Teléfono</label>
+                            <input id="telefono" type="tel" />
+                            <small class="error" id="err-telefono"></small>
+                        </div>
+
+                        <div class="field">
+                            <label for="fecha">Fecha preferida</label>
+                            <input id="fecha" type="date" />
+                            <small class="error" id="err-fecha"></small>
+                        </div>
+
+                        <div class="field">
+                            <label for="hora">Hora preferida</label>
+                            <input id="hora" type="time" />
+                            <small class="error" id="err-hora"></small>
+                        </div>
+                    </div>
+
+                    <div class="checkoutActions">
+                        <button id="btn-comprar" class="btn" type="submit">Finalizar reserva</button>
+                        <button id="btn-wsp" class="btn btn--whatsapp" type="button">Enviar por WhatsApp</button>
+                    </div>
+                </form>
+            </div>
+        </aside>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__grid">
+            <div class="footer__brand">
+                <img src="img/logo.png" alt="Estética Karina Andrea Ostoich" class="footer__logo-img">
+            </div>
+
+            <div class="footer__links">
+                <span>Simulador de reservas</span>
+            </div>
+
+            <div class="footer__copy">
+                <p>Estetica Ostoich</p>
+                <p>© 2026</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="js/app.js"></script>
+</body>
+
+</html>

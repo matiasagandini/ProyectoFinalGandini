@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1,
+        "nombre": "Limpieza facial",
+        "precio": 8000,
+        "duracion": 60,
+        "categoria": "Facial"
+    },
+    {
+        "id": 2,
+        "nombre": "Uñas semipermanentes",
+        "precio": 9000,
+        "duracion": 60,
+        "categoria": "Uñas"
+    },
+    {
+        "id": 3,
+        "nombre": "Pestañas pelo por pelo",
+        "precio": 12000,
+        "duracion": 90,
+        "categoria": "Pestañas"
+    },
+    {
+        "id": 4,
+        "nombre": "Lifting de pestañas",
+        "precio": 11000,
+        "duracion": 60,
+        "categoria": "Pestañas"
+    },
+    {
+        "id": 5,
+        "nombre": "Masaje descontracturante",
+        "precio": 10000,
+        "duracion": 45,
+        "categoria": "Masajes"
+    },
+    {
+        "id": 6,
+        "nombre": "Hidratación profunda",
+        "precio": 13000,
+        "duracion": 50,
+        "categoria": "Facial"
+    }
+]
